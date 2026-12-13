@@ -1,0 +1,6 @@
+title: GlowGarden
+url: https://prokyhouse.github.io
+baseurl: /glow-garden
+markdown: kramdown
+exclude:
+  - README.md
