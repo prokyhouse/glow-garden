@@ -6,13 +6,15 @@ lang: en
 
 # GlowGarden Terms of Service
 
-Updated December 13, 2026 · [Русский](../../ru/terms/) · [Privacy Policy](../privacy/)
+Updated December 14, 2026 · [Русский](../../ru/terms/) · [Privacy Policy](../privacy/)
 
 These terms govern your use of the Android game GlowGarden, provided by Proko Dev. Please read them before playing. If you choose to use the game, you agree to these terms. You may stop playing at any time. Questions or problems can be sent to [prokyhouse@gmail.com](mailto:prokyhouse@gmail.com).
 
 ## Who may play
 
-GlowGarden is intended for people aged 18 or older. You must also have the legal capacity to agree to these terms where you live. The game is for personal, non-commercial play.
+GlowGarden is intended for users aged 13 and older. If applicable law does not allow you to accept these terms on your own, you may use the game with the consent of a parent or legal guardian.
+
+The game is for personal, non-commercial use. Accepting these terms does not by itself constitute consent to the processing of personal data.
 
 ## Playing and saving progress
 
@@ -20,7 +22,7 @@ You can play the puzzles offline. The game stores its boards, marks, decorations
 
 ## Ads and hints
 
-Banners help pay for the game. A rewarded hint is optional. Before watching, you see the exchange offered for the current board position. After the advertising SDK confirms the reward, the game unlocks one explanation for that position. If a video is unavailable or closes before the SDK confirms a reward, you can return to the puzzle. Ad availability depends on the network connection and the advertising provider.
+Banners help pay for the game. You choose whether to watch a video for a hint. When you choose a video hint on the board or in the hint shop, the game immediately requests a video from the ad network. Once the ad network confirms the reward, the game unlocks one explanation for the current board position. If a video is unavailable or closes before the network confirms a reward, you can return to the puzzle. Ad availability depends on the network connection and the advertising provider.
 
 Hints and garden decorations are in-game features. They have no cash value and cannot be sold, transferred or exchanged for money. There are no paid subscriptions or real-money purchases in this version. If a confirmed hint is missing, email the app version, level and approximate time so we can investigate.
 

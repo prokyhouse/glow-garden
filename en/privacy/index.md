@@ -6,9 +6,11 @@ lang: en
 
 # GlowGarden Privacy Policy
 
-Updated December 13, 2026 · [Русский](../../ru/privacy/) · [Terms of Service](../terms/)
+Updated December 14, 2026 · [Русский](../../ru/privacy/) · [Terms of Service](../terms/)
 
-Proko Dev publishes GlowGarden, an Android puzzle game for adults aged 18 and over. This policy covers the game, these document pages and messages you send to us. You can play without giving us a name, email address or phone number. For questions or privacy requests, write to [prokyhouse@gmail.com](mailto:prokyhouse@gmail.com).
+Proko Dev publishes GlowGarden, an Android puzzle game. The game is intended for users aged 13 and older. It is not intended for children under 13.
+
+This policy covers the game, these document pages and messages you send to us. You can play without giving us a name, email address or phone number. For questions or privacy requests, write to [prokyhouse@gmail.com](mailto:prokyhouse@gmail.com).
 
 ## What stays on your device
 
@@ -16,20 +18,24 @@ GlowGarden saves your campaign and daily boards, placed fireflies, marks, moves 
 
 ## Game events and crash reports
 
-In the release app, Yandex AppMetrica starts automatically when you open the game. We use its reports to see where players get stuck, which hints work, how often players return and which app versions crash. There is no analytics switch in Settings.
+In version 0.1.0, the game automatically starts Yandex AppMetrica when you open it and enables the sending of usage statistics and crash reports before your first action. The game does not ask for consent before starting analytics. You cannot turn analytics off in the game settings. We use the reports to see where players get stuck, which hints work, how often players return and which app versions crash.
+
+The game does not ask for or verify your age. It applies the same analytics and advertising settings to everyone, including players aged 13–17 and those whose age is unknown.
 
 - AppMetrica receives technical installation or device identifiers, session times, device model, operating system and app versions. Its servers receive the IP address used to connect and may derive an approximate location. GlowGarden disables advertising identifier tracking and location tracking in its game analytics configuration. The app does not request location permission.
 - Our app-open event includes device model, language and the region from device settings. The region can be unknown. It is a settings value and may differ from the country inferred from the connection.
 - When you start, resume or complete a round, open the hint shop or apply a hint, the app sends an event. Depending on the event, this includes the round and level IDs, game mode, board size, counts of moves, marks and fireflies, active play time in seconds, outcome, hint type and how it was obtained. Crash reports may include the error, stack trace and app and device details.
-- We also measure ad requests, errors, impressions and confirmed rewards. If the network supplies an impression value, the app reports its amount, currency, placement and available precision. This measures advertising revenue paid to the publisher.
+- We also record when you are offered a video for a hint and whether you choose to watch it. We separately record ad requests, errors, impressions and confirmed rewards. If the network supplies an impression value, the app reports its amount, currency, placement and available precision. This measures advertising revenue paid to the publisher.
 
 For the provider's description of technical data and IP-based reporting, see [AppMetrica data safety](https://appmetrica.yandex.com/docs/en/new-users/data-security) and [AppMetrica geographic data](https://appmetrica.yandex.com/docs/en/data-collection/geo).
 
 ## Advertising
 
-GlowGarden uses Yandex Mobile Ads to request a banner during ordinary play. For a hint, you can choose to watch a full-screen video. The network confirms the reward before the game unlocks an explanation. You can play the puzzle without requesting the video.
+When the game is active and an unsolved campaign or daily meadow is open, it automatically requests a banner through Yandex Mobile Ads. The game does not request banners during the tutorial.
 
-The SDK may process the connection IP address, device and app information, technical identifiers, ad requests, impressions, clicks and reward confirmations to deliver and measure ads and detect invalid traffic. The app sends the SDK a negative personalization signal and omits the Google advertising ID permission. Advertising still involves network requests and measurement. Yandex also uses AppMetrica for the operation of its advertising SDK. If you follow an ad to another service, that service's privacy policy applies there. [Yandex Mobile Ads data disclosures](https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android) · [Yandex Privacy Policy](https://yandex.com/legal/confidential/en/)
+The game requests a full-screen video when you tap “Hint” with the video icon on the board or choose “Watch a video for a hint” in the hint shop. This option first becomes available in the last step of the tutorial. Once the ad network confirms the reward, you get an explanation of the move. You can reopen it for the same board position without another video. You can solve the puzzle without hints.
+
+The SDK may process the connection IP address, device and app information, technical identifiers, ad requests, impressions, clicks and reward confirmations to deliver and measure ads and detect invalid traffic. The game tells the ad SDK that consent to personalization has not been given. Even with this setting, the SDK sends data to Yandex to request ads and measure impressions. The app does not include the Google advertising ID permission. Yandex also uses AppMetrica for the operation of its advertising SDK. If you follow an ad to another service, that service's privacy policy applies there. [Yandex Mobile Ads data disclosures](https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android) · [Yandex Privacy Policy](https://yandex.com/legal/confidential/en/)
 
 ## These pages and support email
 
@@ -41,6 +47,10 @@ Progress stays on your device until you clear the app's storage or uninstall it.
 
 ## Your choices and rights
 
-To erase progress on your phone, open **Android Settings → Apps → GlowGarden → Storage → Clear storage**. The next launch begins a new game. To request access, correction or deletion of information already sent, object to processing or withdraw consent where it applies, email us. Describe the request, the app version and, if relevant, the approximate time of the event. Since the game has no accounts, your email alone may not identify a particular installation. We will explain any additional information needed, the action available and any legal retention requirement. You may also contact the competent data protection authority. A parent or guardian who believes a child has used the game can use the same private contact. [prokyhouse@gmail.com](mailto:prokyhouse@gmail.com)
+To erase progress on your phone, open **Android Settings → Apps → GlowGarden → Storage → Clear storage**. The next launch begins a new game.
 
-We will date changes at the top of this policy and provide further notice or obtain consent when required by applicable law.
+To request access to, correction of or deletion of information already sent, object to processing or withdraw consent where it applies, email [prokyhouse@gmail.com](mailto:prokyhouse@gmail.com). A parent or legal guardian can use the same address to ask about the processing of a minor’s data or request its deletion.
+
+Describe the request, the app version and, if relevant, the approximate time of the event. Since the game has no accounts, your email alone may not identify a particular installation. We will explain any additional information needed, the action available and any legal retention requirement. You may also contact the competent data protection authority.
+
+We will date changes at the top of this policy and provide further notice when required by applicable law.
